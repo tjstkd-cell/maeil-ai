@@ -2,10 +2,6 @@ name: maeil-ai-publish
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # 08:00 KST 속보(해외)
-    - cron: "0 3 * * *"    # 12:00 KST 툴
-    - cron: "0 8 * * *"    # 17:00 KST 속보(국내)
-    - cron: "0 11 * * *"   # 20:00 KST 툴
     - cron: "40 * * * *"   # 매시 40분: Claude가 예약한 가이드·자동화·자료실 글에 썸네일 붙이기
   workflow_dispatch:
     inputs:
